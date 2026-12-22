@@ -14,9 +14,11 @@ no build step, no framework. Edit any page directly and re-upload.
 | `case-studies/*.html` | Individual case study pages (6) |
 | `contact.html` | Contact details — phone, email, address (no form) |
 | `credentials.html` | Credentials list |
-| `blog.html` | Blog index (empty state until articles exist) |
+| `blog.html` | Blog index (article cards) |
+| `blog/*.html` | Individual blog articles (photos in `img/blog/`) |
 | `404.html` | Not-found page |
 | `css/style.css` | All styling (design tokens at the top as CSS variables) |
+| `css/blog.css` | Extra styles for blog articles and blog cards |
 | `js/main.js` | Mobile menu, case study filter, footer year |
 
 ## Before launch — checklist
@@ -57,6 +59,8 @@ credentials page (`cv/` folder).
 
 ## Editing tips
 
+- To add a blog article: copy a page in `blog/`, edit the content, and add a card
+  for it at the top of the grid in `blog.html`.
 - All colors/fonts live at the top of `css/style.css` as `--variables`.
 - Every page repeats the same nav and footer — if you change a nav link, change it on
   every page (a find-and-replace across files works well).
